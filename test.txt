@@ -1,4 +1,7 @@
 Author: Inha Andriienko
 
 ich lerne git
-change in branch main
+
+change in merge-test
+
+add new text
